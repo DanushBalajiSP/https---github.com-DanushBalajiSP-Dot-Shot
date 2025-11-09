@@ -1,6 +1,3 @@
-Perfect! Here's a comprehensive README.md file for your DOT-SHOT project:
-
-```markdown
 # 🎲 DOT-SHOT
 
 <div align="center">
@@ -355,6 +352,5 @@ Distributed under the **MIT License**. See `LICENSE` file for more information.
 [🎮 Play Now](https://danushbalajisp.github.io/Dot-Shot/) • [Report Bug](https://github.com/DanushBalajiSP/Dot-Shot/issues) • [Request Feature](https://github.com/DanushBalajiSP/Dot-Shot/issues)
 
 </div>
-```
 
 ***
