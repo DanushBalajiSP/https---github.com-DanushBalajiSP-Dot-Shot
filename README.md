@@ -108,12 +108,12 @@ When a card reaches level 4, choose one:
 
 | Home Screen | Gameplay | Victory |
 |:-----------:|:--------:|:-------:|
-| ![Home](docs/screenshots/home.png) | ![Game](docs/screenshots/gameplay.png) | ![Win](docs/screenshots/victory.png) |
+| ![Home](my-react-app/src/docs/screenshots/home.png) | ![Game](my-react-app/src/docs/screenshots/gameplay.png) | ![Win](my-react-app/src/docs/screenshots/victory.png) |
 
 </div>
 
 ### 🎬 Gameplay GIF
-![Gameplay Demo](docs/demo.gif)
+![Gameplay Demo](my-react-app/src/docs/demo.gif)
 
 *3D dice roll → Face flies to card → Level up animation*
 
